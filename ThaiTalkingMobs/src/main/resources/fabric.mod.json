@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "thai_talking_mobs",
+  "version": "${version}",
+  "name": "ThaiTalkingMobs",
+  "description": "Adds playful Thai TTS voices for villagers and hostile mobs.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "th.co.thaitalkingmobs.ThaiTalkingMobsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
