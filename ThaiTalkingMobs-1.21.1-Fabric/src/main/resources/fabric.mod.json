@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "thaitalkingmobs",
+  "version": "${version}",
+  "name": "Thai Talking Mobs",
+  "description": "Adds randomized Thai AI voice lines to villagers and hostile mobs.",
+  "authors": ["ThaiTalkingMobs Project"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.thaitalkingmobs.ThaiTalkingMobs"],
+    "client": ["com.thaitalkingmobs.client.ThaiTalkingMobsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

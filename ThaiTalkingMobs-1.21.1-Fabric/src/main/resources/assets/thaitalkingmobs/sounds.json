@@ -1,0 +1,31 @@
+{
+  "villager": { "subtitle": "subtitles.thaitalkingmobs.villager", "sounds": [
+    {"name":"thaitalkingmobs:voice/villager_01","stream":false},
+    {"name":"thaitalkingmobs:voice/villager_02","stream":false},
+    {"name":"thaitalkingmobs:voice/villager_03","stream":false},
+    {"name":"thaitalkingmobs:voice/villager_04","stream":false},
+    {"name":"thaitalkingmobs:voice/villager_05","stream":false},
+    {"name":"thaitalkingmobs:voice/villager_06","stream":false}
+  ]},
+  "zombie": { "subtitle": "subtitles.thaitalkingmobs.zombie", "sounds": [
+    "thaitalkingmobs:voice/zombie_01", "thaitalkingmobs:voice/zombie_02", "thaitalkingmobs:voice/zombie_03", "thaitalkingmobs:voice/zombie_04"
+  ]},
+  "skeleton": { "subtitle": "subtitles.thaitalkingmobs.skeleton", "sounds": [
+    "thaitalkingmobs:voice/skeleton_01", "thaitalkingmobs:voice/skeleton_02", "thaitalkingmobs:voice/skeleton_03"
+  ]},
+  "creeper": { "subtitle": "subtitles.thaitalkingmobs.creeper", "sounds": [
+    "thaitalkingmobs:voice/creeper_01", "thaitalkingmobs:voice/creeper_02", "thaitalkingmobs:voice/creeper_03"
+  ]},
+  "witch": { "subtitle": "subtitles.thaitalkingmobs.witch", "sounds": [
+    "thaitalkingmobs:voice/witch_01", "thaitalkingmobs:voice/witch_02", "thaitalkingmobs:voice/witch_03"
+  ]},
+  "enderman": { "subtitle": "subtitles.thaitalkingmobs.enderman", "sounds": [
+    "thaitalkingmobs:voice/enderman_01", "thaitalkingmobs:voice/enderman_02", "thaitalkingmobs:voice/enderman_03"
+  ]},
+  "spider": { "subtitle": "subtitles.thaitalkingmobs.spider", "sounds": [
+    "thaitalkingmobs:voice/spider_01", "thaitalkingmobs:voice/spider_02", "thaitalkingmobs:voice/spider_03"
+  ]},
+  "other": { "subtitle": "subtitles.thaitalkingmobs.other", "sounds": [
+    "thaitalkingmobs:voice/other_01", "thaitalkingmobs:voice/other_02", "thaitalkingmobs:voice/other_03", "thaitalkingmobs:voice/other_04"
+  ]}
+}
